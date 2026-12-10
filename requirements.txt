@@ -1,0 +1,13 @@
+# CPCS 433 — SDAIA V7 risk classification
+# scikit-learn version verified in the archived SVM model files.
+# Other original training-package versions were not recorded.
+# This is a dependency manifest, not an exact historical environment lock.
+scikit-learn==1.6.1
+numpy
+pandas
+scipy
+joblib
+torch
+transformers
+sentencepiece
+ipykernel
