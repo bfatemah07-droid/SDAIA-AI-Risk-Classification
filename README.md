@@ -129,7 +129,7 @@ python analysis/recompute_metrics.py
 
 ## 8. Verification and limitations
 
-The SVM reproduction run matched the archived case-level predictions for all eight held-out experiment/subset combinations. The XLM-R revised notebook has been reviewed, but a new full GPU training run has not been independently verified. Recorded results remain the reference for the paper. The dataset is a research corpus and is not representative of all Saudi AI deployments. Human review remains necessary.
+The SVM reproduction run matched the archived case-level predictions for all eight held-out experiment/subset combinations. Both Linear SVM and XLM-RoBERTa were trained and evaluated across all four experimental configurations (E1–E4). The archived trained checkpoints, validation and test predictions, recorded metrics, and XLM-R training logs support the reported results. The archived results are the reference for the paper; the accompanying notebooks provide the training and evaluation procedures for reproduction. The dataset is a research corpus and is not representative of all Saudi AI deployments. Human review remains necessary.
 
 ## 9. Sources
 
